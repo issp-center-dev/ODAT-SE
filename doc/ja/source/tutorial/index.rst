@@ -3,12 +3,15 @@
 
 このチュートリアルでは、解析関数の最小化問題を例として、ODAT-SEによる逆問題解析の方法を説明します。
 本チュートリアルでは、以下のアルゴリズムを取り上げます。
-このほかに ``global_search`` (scipy.optimize による大域最適化) も利用できます。
 利用可能なアルゴリズムの一覧は :doc:`../algorithm/index` を参照してください。
 
 - ``minsearch``
 
   Nelder-Mead法
+
+- ``global_search``
+
+  scipy.optimize による大域最適化
 
 - ``mapper``
 
@@ -62,6 +65,7 @@
 
   intro
   minsearch
+  global_search
   mapper
   random_search
   bayes

@@ -8,12 +8,15 @@ Tutorials
 
 In these tutorials, how to perform inverse problem analyses using ODAT-SE is explained by examples taken from minimization of analytical functions.
 The following algorithms are covered in these tutorials.
-``global_search`` (global optimization with scipy.optimize) is also available;
-see :doc:`../algorithm/index` for the complete list of the algorithms.
+See :doc:`../algorithm/index` for the complete list of the algorithms.
 
 - ``minsearch``
 
   Nelder-Mead method.
+
+- ``global_search``
+
+  Global optimization with scipy.optimize.
 
 - ``mapper``
 
@@ -66,6 +69,7 @@ The steps in each tutorial are assumed to start from this ODAT-SE directory.
 
    intro
    minsearch
+   global_search
    mapper
    random_search
    bayes

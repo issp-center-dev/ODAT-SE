@@ -1,0 +1,24 @@
+[base]
+dimension = 2
+output_dir = "output"
+
+[solver]
+name = "analytical"
+function_name = "himmelblau"
+
+[runner]
+[runner.log]
+interval = 20
+
+[algorithm]
+name = "global_search"
+seed = 12345
+
+[algorithm.param]
+min_list = [-6.0, -6.0]
+max_list = [ 6.0,  6.0]
+
+[algorithm.global_search]
+method = "shgo"
+n = 256
+sampling_method = "sobol"
